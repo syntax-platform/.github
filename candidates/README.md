@@ -14,9 +14,9 @@
 <p align="center">A learning platform where a lesson is something you do, not something you read.</p>
 
 <p align="center">
-  <a href="https://syntax-platform.github.io/syntax/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/button-open-dark.svg" /><img alt="Open Syntax" src="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/button-open-light.svg" /></picture></a>
-  <a href="https://github.com/syntax-platform/syntax/tree/next/plan"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/button-plan-dark.svg" /><img alt="The plan" src="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/button-plan-light.svg" /></picture></a>
-  <a href="https://github.com/syntax-platform/syntax/tree/next"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/button-code-dark.svg" /><img alt="The code" src="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/button-code-light.svg" /></picture></a>
+  <a href="https://syntax-platform.github.io/syntax/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/button-open-dark.svg" /><img alt="Open Syntax" src="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/button-open-light.svg" /></picture></a>&nbsp;
+  <a href="https://github.com/syntax-platform/syntax/tree/next/plan"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/button-plan-dark.svg" /><img alt="Plan" src="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/button-plan-light.svg" /></picture></a>&nbsp;
+  <a href="https://github.com/syntax-platform/syntax/tree/next"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/button-code-dark.svg" /><img alt="Code" src="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/button-code-light.svg" /></picture></a>
 </p>
 
 Syntax runs in your browser. [Open it](https://syntax-platform.github.io/syntax/), start a course, and you are in a lesson: you drag a point on a graph or pick an answer, and when you are wrong the lesson tells you why. You do not need an account.
@@ -55,7 +55,7 @@ That extension system is being replaced, and its replacement is not designed yet
 
 ---
 
-<sub><b>Candidate B.</b> Sema alone, with the name set as ordinary text under her. The text below it would be the same as above.</sub>
+<sub><b>Candidate B.</b> Sema alone, with the name set as ordinary text underneath. The text below it would be the same as above.</sub>
 
 <p align="center">
   <a href="https://syntax-platform.github.io/syntax/">

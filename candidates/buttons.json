@@ -10,7 +10,7 @@
       "ink": "#ffffff"
     },
     "dark": {
-      "edge": "#6e7681",
+      "edge": "#9198a1",
       "fill": "#010409",
       "ink": "#f0f6fc"
     }
@@ -170,11 +170,11 @@
     },
     {
       "name": "plan",
-      "label": "THE PLAN"
+      "label": "PLAN"
     },
     {
       "name": "code",
-      "label": "THE CODE"
+      "label": "CODE"
     }
   ]
 }
