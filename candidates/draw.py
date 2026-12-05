@@ -7,12 +7,12 @@ The drawing lives in the JSON files: the pixel grids, the colours, where each pi
 and when the eyes blink. This script only turns that into rectangles. It is throwaway:
 after a candidate is chosen, the kept script is written again from a blueprint.
 
-For each banner it writes these files:
-    <name>-light.svg, <name>-dark.svg        no background, for the page in that theme
-    <name>-on-light.svg, <name>-on-dark.svg  the same on a painted page colour, to show
-                                             one theme to a visitor who uses the other
-    <name>-small-light.svg, -small-dark.svg  only if the data has "pixel_small": the first
-                                             pair drawn with smaller cells, for a narrow screen
+For each banner it writes six files:
+    <name>-light.svg, <name>-dark.svg              no background, for the page in that theme
+    <name>-still-light.svg, <name>-still-dark.svg  the same with no blink, for a visitor who
+                                                   has asked their device for less motion
+    <name>-on-light.svg, <name>-on-dark.svg        on a painted page colour, to show one theme
+                                                   to a visitor who uses the other
 For buttons.json it writes <button>-light.svg and <button>-dark.svg for each button.
 """
 import json
@@ -95,48 +95,50 @@ def blink_style(blink):
         '<style>'
         f'.lid {{ opacity: 0; animation: blink {cycle}s steps(1, end) infinite }}'
         f'@keyframes blink {{ {" ".join(frames)} }}'
-        '@media (prefers-reduced-motion: reduce) { .lid { animation: none } }'
         '</style>'
     )
 
 
-def picture(data, theme, backdrop=False, small=False):
-    """One banner as SVG text."""
+def picture(data, theme, backdrop=False, still=False):
+    """One banner as SVG text, with its width and height."""
     palette = data['palettes'][theme]
     grid = compose(data, data['place'])
     lids = compose(data, data['blink']['place']) if 'blink' in data else {}
     margin = data.get('margin', 1) + (data.get('backdrop_margin', 6) if backdrop else 0)
+    # The lids count toward the size even in the still picture, so every version is the same size.
     everything = list(grid) + list(lids)
     left = min(x for x, _ in everything) - margin
     top = min(y for _, y in everything) - margin
     columns = max(x for x, _ in everything) + margin + 1 - left
     rows = max(y for _, y in everything) + margin + 1 - top
-    size = data['pixel_small'] if small else data['pixel']
+    size = data['pixel']
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{columns * size}" height="{rows * size}" '
         f'viewBox="0 0 {columns} {rows}" shape-rendering="crispEdges" role="img" aria-label="{data["label"]}">',
         f'<title>{data["label"]}</title>',
     ]
-    if 'blink' in data:
+    blinks = bool(lids) and not still
+    if blinks:
         parts.append(blink_style(data['blink']))
     if backdrop:
         parts.append(f'<rect width="{columns}" height="{rows}" fill="{PAGE[theme]}"/>')
     parts += rects(grid, palette, left, top)
-    if lids:
+    if blinks:
         parts.append('<g class="lid">' + ''.join(rects(lids, palette, left, top)) + '</g>')
     parts.append('</svg>')
     return '\n'.join(parts) + '\n', columns * size, rows * size
 
 
+def write(name, text, width, height):
+    (OUT / name).write_text(text, encoding='utf-8', newline='\n')
+    print(f'{name}: {width} by {height}')
+
+
 def draw_banner(path):
     data = json.loads(path.read_text(encoding='utf-8'))
     for theme in ('light', 'dark'):
-        kinds = [('', {}), ('on-', {'backdrop': True})] + ([('small-', {'small': True})] if 'pixel_small' in data else [])
-        for tag, options in kinds:
-            text, width, height = picture(data, theme, **options)
-            name = f'{path.stem}-{tag}{theme}.svg'
-            (OUT / name).write_text(text, encoding='utf-8', newline='\n')
-            print(f'{name}: {width} by {height}')
+        for tag, options in (('', {}), ('still-', {'still': True}), ('on-', {'backdrop': True})):
+            write(f'{path.stem}-{tag}{theme}.svg', *picture(data, theme, **options))
 
 
 def draw_buttons(path):
@@ -148,17 +150,12 @@ def draw_buttons(path):
         columns, rows = text_width + 2 * data['pad_x'], data['rows']
         edge, inside = 'e' * columns, 'e' + 'f' * (columns - 2) + 'e'
         block = [edge] + [inside] * (rows - 2) + [edge]
-        own = button.get('palettes', {})  # a button may recolour itself, as the main one does
-        palettes = {theme: dict(colours, **own.get(theme, {})) for theme, colours in data['palettes'].items()}
-        one = dict(data, palettes=palettes, label=label.title(), margin=0, sprites={'block': block}, place=[
+        one = dict(data, label=label.title(), margin=0, sprites={'block': block}, place=[
             {'sprite': 'block', 'x': 0, 'y': 0, 'recolor': {'e': 'edge', 'f': 'fill'}},
             {'text': label, 'font': 'caps', 'x': data['pad_x'], 'y': (rows - 7) // 2, 'advance': data['advance'], 'recolor': {'k': 'ink'}},
         ])
         for theme in ('light', 'dark'):
-            text, width, height = picture(one, theme)
-            name = f'button-{button["name"]}-{theme}.svg'
-            (OUT / name).write_text(text, encoding='utf-8', newline='\n')
-            print(f'{name}: {width} by {height}')
+            write(f'button-{button["name"]}-{theme}.svg', *picture(one, theme))
 
 
 if __name__ == '__main__':

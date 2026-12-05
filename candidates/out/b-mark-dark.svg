@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="88" height="140" viewBox="0 0 22 35" shape-rendering="crispEdges" role="img" aria-label="Sema, the Syntax semicolon">
 <title>Sema, the Syntax semicolon</title>
-<style>.lid { opacity: 0; animation: blink 12s steps(1, end) infinite }@keyframes blink { 0% { opacity: 0 } 30.000% { opacity: 1 } 31.333% { opacity: 0 } 78.333% { opacity: 1 } 79.667% { opacity: 0 } 81.667% { opacity: 1 } 83.000% { opacity: 0 } 100% { opacity: 0 } }@media (prefers-reduced-motion: reduce) { .lid { animation: none } }</style>
+<style>.lid { opacity: 0; animation: blink 12s steps(1, end) infinite }@keyframes blink { 0% { opacity: 0 } 30.000% { opacity: 1 } 31.333% { opacity: 0 } 78.333% { opacity: 1 } 79.667% { opacity: 0 } 81.667% { opacity: 1 } 83.000% { opacity: 0 } 100% { opacity: 0 } }</style>
 <rect x="7" y="1" width="8" height="1" fill="#f0f6fc"/>
 <rect x="5" y="2" width="12" height="1" fill="#f0f6fc"/>
 <rect x="4" y="3" width="2" height="1" fill="#f0f6fc"/>

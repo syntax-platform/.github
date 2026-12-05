@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="605" height="130" viewBox="0 0 121 26" shape-rendering="crispEdges" role="img" aria-label="Syntax">
 <title>Syntax</title>
-<style>.lid { opacity: 0; animation: blink 12s steps(1, end) infinite }@keyframes blink { 0% { opacity: 0 } 30.000% { opacity: 1 } 31.333% { opacity: 0 } 78.333% { opacity: 1 } 79.667% { opacity: 0 } 81.667% { opacity: 1 } 83.000% { opacity: 0 } 100% { opacity: 0 } }@media (prefers-reduced-motion: reduce) { .lid { animation: none } }</style>
+<style>.lid { opacity: 0; animation: blink 12s steps(1, end) infinite }@keyframes blink { 0% { opacity: 0 } 30.000% { opacity: 1 } 31.333% { opacity: 0 } 78.333% { opacity: 1 } 79.667% { opacity: 0 } 81.667% { opacity: 1 } 83.000% { opacity: 0 } 100% { opacity: 0 } }</style>
 <rect x="110" y="1" width="6" height="1" fill="#f0f6fc"/>
 <rect x="108" y="2" width="10" height="1" fill="#f0f6fc"/>
 <rect x="2" y="3" width="13" height="1" fill="#f0f6fc"/>
