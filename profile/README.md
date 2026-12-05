@@ -1,9 +1,9 @@
 ﻿<p align="center">
   <a href="https://syntax-platform.github.io/syntax/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syntax-platform/syntax/main/public/assets/syntax-pixel-banner-dark.png" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/syntax-platform/syntax/main/public/assets/syntax-pixel-banner-light.png" />
-      <img alt="Syntax" src="https://raw.githubusercontent.com/syntax-platform/syntax/main/public/assets/syntax-pixel-banner-light.png" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syntax-platform/syntax/main/app/public/assets/syntax-pixel-banner-dark.png" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/syntax-platform/syntax/main/app/public/assets/syntax-pixel-banner-light.png" />
+      <img alt="Syntax" src="https://raw.githubusercontent.com/syntax-platform/syntax/main/app/public/assets/syntax-pixel-banner-light.png" width="100%" />
     </picture>
   </a>
 </p>
