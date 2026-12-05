@@ -99,17 +99,20 @@ That extension system is being replaced, and its replacement is not designed yet
 
 <sub><b>Both themes.</b> Each banner as it looks on a light page and on a dark page, whichever theme you use.</sub>
 
-<p align="center"><sub><b>A</b>, on a light page and on a dark page</sub><br />
+<p align="center"><sub><b>A</b>, on a light page and on a dark page</sub></p>
+<p align="center">
   <img alt="Candidate A on a light page" src="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/a-keys-on-light.svg" width="330" />
   <img alt="Candidate A on a dark page" src="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/a-keys-on-dark.svg" width="330" />
 </p>
 
-<p align="center"><sub><b>B</b>, on a light page and on a dark page</sub><br />
+<p align="center"><sub><b>B</b>, on a light page and on a dark page</sub></p>
+<p align="center">
   <img alt="Candidate B on a light page" src="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/b-mark-on-light.svg" />
   <img alt="Candidate B on a dark page" src="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/b-mark-on-dark.svg" />
 </p>
 
-<p align="center"><sub><b>C</b>, on a light page and on a dark page</sub><br />
+<p align="center"><sub><b>C</b>, on a light page and on a dark page</sub></p>
+<p align="center">
   <img alt="Candidate C on a light page" src="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/c-sentence-on-light.svg" width="330" />
   <img alt="Candidate C on a dark page" src="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/c-sentence-on-dark.svg" width="330" />
 </p>
