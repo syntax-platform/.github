@@ -1,10 +1,12 @@
-<sub>Three candidates for the header of the organisation's page. <b>A</b> is shown first, with the proposed text under it, as the page would look. <b>B</b> and <b>C</b> follow. Each one in both themes is <a href="#both-themes">at the bottom</a>. Sema blinks about every six seconds.</sub>
+<sub>Three candidates for the header of the organisation's page. <b>A</b> is shown first, with the proposed text under it, as the page would look. <b>B</b> and <b>C</b> follow. Each one in both themes is <a href="#both-themes">at the bottom</a>. Sema blinks about every six seconds, and holds still if your device is set to reduce motion.</sub>
 
 ---
 
 <p align="center">
   <a href="https://syntax-platform.github.io/syntax/">
     <picture>
+      <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/a-keys-still-dark.svg" />
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/a-keys-still-light.svg" />
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/a-keys-dark.svg" />
       <img alt="Syntax" src="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/a-keys-light.svg" />
     </picture>
@@ -60,6 +62,8 @@ That extension system is being replaced, and its replacement is not designed yet
 <p align="center">
   <a href="https://syntax-platform.github.io/syntax/">
     <picture>
+      <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/b-mark-still-dark.svg" />
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/b-mark-still-light.svg" />
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/b-mark-dark.svg" />
       <img alt="Sema, the Syntax semicolon" src="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/b-mark-light.svg" />
     </picture>
@@ -77,6 +81,8 @@ That extension system is being replaced, and its replacement is not designed yet
 <p align="center">
   <a href="https://syntax-platform.github.io/syntax/">
     <picture>
+      <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/c-sentence-still-dark.svg" />
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/c-sentence-still-light.svg" />
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/c-sentence-dark.svg" />
       <img alt="See it; try it" src="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/c-sentence-light.svg" />
     </picture>
