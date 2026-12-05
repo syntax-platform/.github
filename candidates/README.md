@@ -99,10 +99,19 @@ That extension system is being replaced, and its replacement is not designed yet
 
 <sub><b>Both themes.</b> Each banner as it looks on a light page and on a dark page, whichever theme you use.</sub>
 
-| | On a light page | On a dark page |
-| :---: | :---: | :---: |
-| **A** | <img alt="Candidate A on a light page" src="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/a-keys-on-light.svg" width="330" /> | <img alt="Candidate A on a dark page" src="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/a-keys-on-dark.svg" width="330" /> |
-| **B** | <img alt="Candidate B on a light page" src="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/b-mark-on-light.svg" /> | <img alt="Candidate B on a dark page" src="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/b-mark-on-dark.svg" /> |
-| **C** | <img alt="Candidate C on a light page" src="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/c-sentence-on-light.svg" width="330" /> | <img alt="Candidate C on a dark page" src="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/c-sentence-on-dark.svg" width="330" /> |
+<p align="center"><sub><b>A</b>, on a light page and on a dark page</sub><br />
+  <img alt="Candidate A on a light page" src="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/a-keys-on-light.svg" width="330" />
+  <img alt="Candidate A on a dark page" src="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/a-keys-on-dark.svg" width="330" />
+</p>
+
+<p align="center"><sub><b>B</b>, on a light page and on a dark page</sub><br />
+  <img alt="Candidate B on a light page" src="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/b-mark-on-light.svg" />
+  <img alt="Candidate B on a dark page" src="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/b-mark-on-dark.svg" />
+</p>
+
+<p align="center"><sub><b>C</b>, on a light page and on a dark page</sub><br />
+  <img alt="Candidate C on a light page" src="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/c-sentence-on-light.svg" width="330" />
+  <img alt="Candidate C on a dark page" src="https://raw.githubusercontent.com/syntax-platform/.github/face-candidates/candidates/out/c-sentence-on-dark.svg" width="330" />
+</p>
 
 <sub>Every picture here is drawn by <a href="draw.py"><code>draw.py</code></a> from the grids in <a href="a-keys.json"><code>a-keys.json</code></a>, <a href="b-mark.json"><code>b-mark.json</code></a>, <a href="c-sentence.json"><code>c-sentence.json</code></a> and <a href="buttons.json"><code>buttons.json</code></a>. The script is a trial and will be written again once one is chosen.</sub>
