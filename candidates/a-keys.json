@@ -1,0 +1,302 @@
+{
+  "about": "Candidate A, the keys. SYNTAX on six key caps, each letter cut out of its cap, and Sema as the semicolon that ends the line. One grid cell is drawn `pixel` screen pixels wide. A piece listed later in `place` covers an earlier one. `blink` lists the seconds, within each cycle, at which the eyelids show.",
+  "keys": {
+    ".": "nothing: the page shows through",
+    "k": "ink, the colour of the page text",
+    "u": "the front face of a key",
+    "hole": "a letter cut out of a key: not drawn, the page shows through",
+    "v": "Sema, body",
+    "l": "Sema, shine",
+    "d": "Sema, shade",
+    "e": "Sema, eyes",
+    "m": "Sema, mouth",
+    "p": "Sema, cheeks"
+  },
+  "label": "Syntax",
+  "pixel": 5,
+  "margin": 1,
+  "palettes": {
+    "light": {
+      "v": "#1f2328",
+      "l": "#6e7781",
+      "d": "#1f2328",
+      "e": "#ffffff",
+      "m": "#ffffff",
+      "p": "#ff8fb8",
+      "k": "#1f2328",
+      "u": "#456dff"
+    },
+    "dark": {
+      "v": "#f0f6fc",
+      "l": "#f0f6fc",
+      "d": "#aab4c0",
+      "e": "#0d1117",
+      "m": "#0d1117",
+      "p": "#ff8fb8",
+      "k": "#f0f6fc",
+      "u": "#456dff"
+    }
+  },
+  "fonts": {
+    "caps": {
+      "S": [
+        ".kkkkkkkk",
+        "kkkkkkkkk",
+        "kkkkkkkkk",
+        "kkk......",
+        "kkk......",
+        "kkkkkkkk.",
+        "kkkkkkkkk",
+        ".kkkkkkkk",
+        "......kkk",
+        "......kkk",
+        "kkkkkkkkk",
+        "kkkkkkkkk",
+        "kkkkkkkk."
+      ],
+      "Y": [
+        "kkk...kkk",
+        "kkk...kkk",
+        "kkk...kkk",
+        "kkk...kkk",
+        ".kkk.kkk.",
+        ".kkkkkkk.",
+        "..kkkkk..",
+        "...kkk...",
+        "...kkk...",
+        "...kkk...",
+        "...kkk...",
+        "...kkk...",
+        "...kkk..."
+      ],
+      "N": [
+        "kkk...kkk",
+        "kkkk..kkk",
+        "kkkk..kkk",
+        "kkkkk.kkk",
+        "kkkkk.kkk",
+        "kkkkkkkkk",
+        "kkk.kkkkk",
+        "kkk.kkkkk",
+        "kkk..kkkk",
+        "kkk..kkkk",
+        "kkk...kkk",
+        "kkk...kkk",
+        "kkk...kkk"
+      ],
+      "T": [
+        "kkkkkkkkk",
+        "kkkkkkkkk",
+        "kkkkkkkkk",
+        "...kkk...",
+        "...kkk...",
+        "...kkk...",
+        "...kkk...",
+        "...kkk...",
+        "...kkk...",
+        "...kkk...",
+        "...kkk...",
+        "...kkk...",
+        "...kkk..."
+      ],
+      "A": [
+        "..kkkkk..",
+        ".kkkkkkk.",
+        "kkkkkkkkk",
+        "kkk...kkk",
+        "kkk...kkk",
+        "kkk...kkk",
+        "kkkkkkkkk",
+        "kkkkkkkkk",
+        "kkkkkkkkk",
+        "kkk...kkk",
+        "kkk...kkk",
+        "kkk...kkk",
+        "kkk...kkk"
+      ],
+      "X": [
+        "kkk...kkk",
+        "kkk...kkk",
+        "kkk...kkk",
+        ".kkk.kkk.",
+        ".kkkkkkk.",
+        "..kkkkk..",
+        "...kkk...",
+        "..kkkkk..",
+        ".kkkkkkk.",
+        ".kkk.kkk.",
+        "kkk...kkk",
+        "kkk...kkk",
+        "kkk...kkk"
+      ]
+    }
+  },
+  "sprites": {
+    "key": [
+      ".kkkkkkkkkkkkk.",
+      "kkkkkkkkkkkkkkk",
+      "kkkkkkkkkkkkkkk",
+      "kkkkkkkkkkkkkkk",
+      "kkkkkkkkkkkkkkk",
+      "kkkkkkkkkkkkkkk",
+      "kkkkkkkkkkkkkkk",
+      "kkkkkkkkkkkkkkk",
+      "kkkkkkkkkkkkkkk",
+      "kkkkkkkkkkkkkkk",
+      "kkkkkkkkkkkkkkk",
+      "kkkkkkkkkkkkkkk",
+      "kkkkkkkkkkkkkkk",
+      "kkkkkkkkkkkkkkk",
+      "kkkkkkkkkkkkkkk",
+      "kkkkkkkkkkkkkkk",
+      ".kkkkkkkkkkkkk."
+    ],
+    "head": [
+      "....vvvvvv....",
+      "..vvvvvvvvvv..",
+      ".vvllvvvvvvvv.",
+      ".vlvvvvvvvvvv.",
+      "vvvvvvvvvvvvvv",
+      "vvveevvvveevvv",
+      "vvveevvvveevvv",
+      "vvveevvvveevvd",
+      "vppvvmvvmvppvd",
+      ".vvvvvmmvvvdd.",
+      ".vvvvvvvvvddd.",
+      "..vvvvvvdddd..",
+      "....dddddd...."
+    ],
+    "tail": [
+      "..vvvvv..",
+      ".vvvvvvd.",
+      ".vvvvvvd.",
+      ".vvvvvvd.",
+      "..vvvvvd.",
+      "....vvvd.",
+      "....vvd..",
+      "...vvd...",
+      "..vv....."
+    ],
+    "lids": [
+      "..............",
+      "..............",
+      "..............",
+      "..............",
+      "..............",
+      "...ee....ee...",
+      "..evve..evve..",
+      "...vv....vv...",
+      "..............",
+      "..............",
+      "..............",
+      "..............",
+      ".............."
+    ]
+  },
+  "place": [
+    {
+      "sprite": "key",
+      "x": 0,
+      "y": 0,
+      "lip": {
+        "under": "k",
+        "rows": 3,
+        "key": "u"
+      }
+    },
+    {
+      "sprite": "key",
+      "x": 17,
+      "y": 0,
+      "lip": {
+        "under": "k",
+        "rows": 3,
+        "key": "u"
+      }
+    },
+    {
+      "sprite": "key",
+      "x": 34,
+      "y": 0,
+      "lip": {
+        "under": "k",
+        "rows": 3,
+        "key": "u"
+      }
+    },
+    {
+      "sprite": "key",
+      "x": 51,
+      "y": 0,
+      "lip": {
+        "under": "k",
+        "rows": 3,
+        "key": "u"
+      }
+    },
+    {
+      "sprite": "key",
+      "x": 68,
+      "y": 0,
+      "lip": {
+        "under": "k",
+        "rows": 3,
+        "key": "u"
+      }
+    },
+    {
+      "sprite": "key",
+      "x": 85,
+      "y": 0,
+      "lip": {
+        "under": "k",
+        "rows": 3,
+        "key": "u"
+      }
+    },
+    {
+      "text": "SYNTAX",
+      "font": "caps",
+      "x": 3,
+      "y": 2,
+      "advance": 17,
+      "recolor": {
+        "k": "hole"
+      }
+    },
+    {
+      "sprite": "head",
+      "x": 105,
+      "y": -2
+    },
+    {
+      "sprite": "tail",
+      "x": 108,
+      "y": 13
+    }
+  ],
+  "blink": {
+    "cycle_seconds": 12,
+    "closed_seconds": [
+      [
+        3.6,
+        3.76
+      ],
+      [
+        9.4,
+        9.56
+      ],
+      [
+        9.8,
+        9.96
+      ]
+    ],
+    "place": [
+      {
+        "sprite": "lids",
+        "x": 105,
+        "y": -2
+      }
+    ]
+  }
+}
