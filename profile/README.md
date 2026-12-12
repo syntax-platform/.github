@@ -18,7 +18,10 @@ Syntax is an open-source learning site where you see an idea, touch it, get it w
 | :--- | :--- |
 | [syntax](https://github.com/syntax-platform/syntax) | The website, the course core, the course server and Syntax's own courses. Start here. |
 | [syntax-dev](https://github.com/syntax-platform/syntax-dev) | Nightly builds, live at [syntax-platform.github.io/syntax-dev](https://syntax-platform.github.io/syntax-dev/). |
-| Retired | [syntax-course](https://github.com/syntax-platform/syntax-course), [syntax-canvas](https://github.com/syntax-platform/syntax-canvas), [syntax-sdks](https://github.com/syntax-platform/syntax-sdks), [syntax-official-extensions](https://github.com/syntax-platform/syntax-official-extensions), [syntax-community](https://github.com/syntax-platform/syntax-community), [syntax-beta](https://github.com/syntax-platform/syntax-beta) and [syntax-infra](https://github.com/syntax-platform/syntax-infra). Read-only; their work moved into syntax or was retired with the original app. |
+| [syntax-official-extensions](https://github.com/syntax-platform/syntax-official-extensions) | First-party extensions, waiting for the new extension system. |
+| [syntax-community](https://github.com/syntax-platform/syntax-community) | The community catalog, waiting for the new extension system. |
+| [syntax-beta](https://github.com/syntax-platform/syntax-beta) | Where Beta builds will be published. |
+| Retired | [syntax-course](https://github.com/syntax-platform/syntax-course), [syntax-canvas](https://github.com/syntax-platform/syntax-canvas) and [syntax-sdks](https://github.com/syntax-platform/syntax-sdks). Read-only; their work moved into syntax. |
 
 ## Try It
 
