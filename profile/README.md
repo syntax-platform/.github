@@ -1,14 +1,21 @@
 <p align="center">
-  <a href="https://github.com/syntax-platform/syntax">
+  <a href="https://syntax-platform.github.io/syntax/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syntax-platform/syntax/main/public/assets/syntax-pixel-banner-dark.png" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/syntax-platform/syntax/main/public/assets/syntax-pixel-banner-light.png" />
-      <img alt="Syntax, with Sema the semicolon" src="https://raw.githubusercontent.com/syntax-platform/syntax/main/public/assets/syntax-pixel-banner-light.png" width="100%" />
+      <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syntax-platform/.github/main/assets/banners/a-keys-still-dark.svg" />
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/syntax-platform/.github/main/assets/banners/a-keys-still-light.svg" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syntax-platform/.github/main/assets/banners/a-keys-dark.svg" />
+      <img alt="Syntax" src="https://raw.githubusercontent.com/syntax-platform/.github/main/assets/banners/a-keys-light.svg" />
     </picture>
   </a>
 </p>
 
 <h3 align="center">Lessons you do, not lessons you read.</h3>
+
+<p align="center">
+  <a href="https://syntax-platform.github.io/syntax/"><img alt="Open Syntax" src="https://img.shields.io/badge/Open_Syntax-141414?style=for-the-badge" /></a>
+  <a href="https://syntax-platform.github.io/syntax-dev/"><img alt="Nightly" src="https://img.shields.io/badge/Nightly-141414?style=for-the-badge" /></a>
+  <a href="https://github.com/syntax-platform/syntax"><img alt="Source" src="https://img.shields.io/badge/Source-141414?style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
 
 Syntax is an open-source learning site where you see an idea, touch it, get it wrong, and the lesson tells you why. Courses are plain files made of ready-made interactive pages, so a teacher, a student or an AI can write one.
 
