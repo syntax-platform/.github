@@ -1,0 +1,130 @@
+{
+  "about": "Candidate B, the mark. Sema alone, drawn larger, with the name set under it as ordinary page text. Same rules as the other two files.",
+  "keys": {
+    ".": "nothing: the page shows through",
+    "k": "ink, the colour of the page text",
+    "u": "the front face of a key",
+    "hole": "a letter cut out of a key: not drawn, the page shows through",
+    "v": "Sema, body",
+    "l": "Sema, shine",
+    "d": "Sema, shade",
+    "e": "Sema, eyes",
+    "m": "Sema, mouth",
+    "p": "Sema, cheeks"
+  },
+  "label": "Sema, the Syntax semicolon",
+  "pixel": 4,
+  "margin": 1,
+  "palettes": {
+    "light": {
+      "v": "#1f2328",
+      "l": "#6e7781",
+      "d": "#1f2328",
+      "e": "#ffffff",
+      "m": "#ffffff",
+      "p": "#ff8fb8"
+    },
+    "dark": {
+      "v": "#f0f6fc",
+      "l": "#f0f6fc",
+      "d": "#aab4c0",
+      "e": "#0d1117",
+      "m": "#0d1117",
+      "p": "#ff8fb8"
+    }
+  },
+  "fonts": {},
+  "sprites": {
+    "head": [
+      "......vvvvvvvv......",
+      "....vvvvvvvvvvvv....",
+      "...vvlllvvvvvvvvv...",
+      "..vvllvvvvvvvvvvvv..",
+      ".vvlvvvvvvvvvvvvvvv.",
+      ".vvvvvvvvvvvvvvvvvv.",
+      "vvvveeevvvvvveeevvvv",
+      "vvvveeevvvvvveeevvvv",
+      "vvvveeevvvvvveeevvvv",
+      "vvvveeevvvvvveeevvvv",
+      "vvvveeevvvvvveeevvvd",
+      "vvppvvvvmvvmvvvvppvd",
+      ".vvvvvvvvmmvvvvvvdd.",
+      ".vvvvvvvvvvvvvvvvdd.",
+      "..vvvvvvvvvvvvvddd..",
+      "...vvvvvvvvvvdddd...",
+      "....vvvvvvdddddd....",
+      "......dddddddd......"
+    ],
+    "tail": [
+      "....vvvvv....",
+      "..vvvvvvvvv..",
+      ".vvvvvvvvvvd.",
+      ".vvvvvvvvvvd.",
+      ".vvvvvvvvvvd.",
+      "..vvvvvvvvvd.",
+      "....vvvvvvdd.",
+      "......vvvvdd.",
+      "......vvvdd..",
+      ".....vvvdd...",
+      "....vvvd.....",
+      "...vvv.......",
+      "..vv........."
+    ],
+    "lids": [
+      "....................",
+      "....................",
+      "....................",
+      "....................",
+      "....................",
+      "....................",
+      "....vvv......vvv....",
+      "....vvv......vvv....",
+      "....eee......eee....",
+      "...evvve....evvve...",
+      "....vvv......vvv....",
+      "....................",
+      "....................",
+      "....................",
+      "....................",
+      "....................",
+      "....................",
+      "...................."
+    ]
+  },
+  "place": [
+    {
+      "sprite": "head",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "sprite": "tail",
+      "x": 4,
+      "y": 20
+    }
+  ],
+  "blink": {
+    "cycle_seconds": 12,
+    "closed_seconds": [
+      [
+        3.6,
+        3.76
+      ],
+      [
+        9.4,
+        9.56
+      ],
+      [
+        9.8,
+        9.96
+      ]
+    ],
+    "place": [
+      {
+        "sprite": "lids",
+        "x": 0,
+        "y": 0
+      }
+    ]
+  }
+}
